@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - CDN Domains
-# Last Updated: 2026-12-01T14:04:21.546Z
-# Size: 4698
+# Last Updated: 2026-12-05T16:16:06.338Z
+# Size: 4704
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains object storage and static assets CDN domains.
 #
-# $content-hash-v1$:qtmgv7p3sh4RG1S39M5kA9LWDTxz7jom9t1rjKBnx_g$
+# $content-hash-v1$:WqavXBfrE1jdaDbo86u3hJ_SSVSfQui-UJTa4p6rPRQ$
 #########################################
 full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 full:0x0.st
@@ -1050,6 +1050,7 @@ full:s3.anilist.co
 full:s3.envato.com
 full:s3.go2778.com
 full:s4.anilist.co
+full:s53.erome.com
 full:sat.windy.com
 sendspace.com
 sfbassets.com
@@ -1793,6 +1794,7 @@ full:assets.volvo.com
 full:assets.xmind.net
 full:assets.zephr.com
 full:assets2.canny.io
+full:avatar.erome.com
 full:badges.gitter.im
 blackbaudcdn.net
 blink-script.com
@@ -1893,6 +1895,7 @@ full:f.convertkit.com
 fakestoreapi.com
 full:fast.appcues.com
 full:fdn.gsmarena.com
+full:file-paa.zoom.us
 files.bbci.co.uk
 files.gitbook.io
 full:files.stripe.com
@@ -2623,6 +2626,7 @@ full:imagecdn.mixlr.com
 full:imageio.forbes.com
 images-dnxlive.com
 images.androeed.ru
+full:images.barrons.com
 full:images.g2crowd.com
 full:images.moegoat.com
 full:images.samsung.com
@@ -3574,6 +3578,7 @@ full:quests.armorgames.com
 full:resize-image.vocus.cc
 full:resizing.flixster.com
 full:resource-accel.fs.com
+full:resource.flomoapp.com
 full:resource.logitech.com
 full:rest.happierleads.com
 full:scontent.whatsapp.net
@@ -3923,6 +3928,7 @@ contenthub.allstate.com
 full:creator-image.javhd.com
 full:cw-image-resizer.cwg.tw
 full:dd.blackhawknetwork.com
+full:digitalassets.tesla.com
 full:dlstats.izzyondroid.org
 full:doujin-assets.dmm.co.jp
 full:eaassets-a.akamaihd.net
