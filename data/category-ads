@@ -1,5 +1,5 @@
-# This file contains domains that clearly serving for ads or tracking.
-# We cannot separate ads and tracking domains clearly, so they are mixed together.
+# This file contains domains that clearly serving for ads.
+# Some tracking domains are mixed together, because we cannot separate certain domains clearly.
 include:category-ads-ir
 
 include:36kr @ads
@@ -46,6 +46,7 @@ include:picacg @ads
 include:pikpak @ads
 include:pixiv @ads
 include:qihoo360 @ads
+include:qingtingfm @ads
 include:rostelecom @ads
 include:samsung @ads
 include:sber @ads
@@ -69,7 +70,6 @@ include:zhihu @ads
 include:zuoyebang @ads
 
 # Other domains for ads serving
-51.la
 51y5.net
 a.adtng.com
 aaxads.com
@@ -87,7 +87,6 @@ cdn.banclip.com
 cfts1tifqr.com
 contentabc.com
 cretgate.com
-data.flurry.com
 decide.mixpanel.com
 emogi.com
 ero-advertising.com
