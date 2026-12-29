@@ -3,3 +3,7 @@ include:dropbox @-cn
 include:mega @-cn
 include:pikpak @-cn
 include:onedrive @-cn
+
+# Microsoft SharePoint / OneDrive for Business（租户子域由根域规则覆盖）
+sharepoint.com
+sharepointonline.com
