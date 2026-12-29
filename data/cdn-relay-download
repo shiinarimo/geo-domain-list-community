@@ -1,0 +1,12 @@
+# 游戏平台下载（Steam / Epic / Battle.net / GOG / EA / Ubisoft / PSN），排除 @cn 国内节点
+include:category-game-platforms-download @-cn
+
+# Android APK 商店
+include:category-android-app-download @-cn
+
+# 系统与应用更新 / 下载
+include:apple-update
+include:itunes @-cn
+include:hoyoverse
+include:github
+include:docker
