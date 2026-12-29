@@ -1,6 +1,7 @@
 # CDN / 下载分流聚合：按分组引用，手工补充放最后
 include:cdn-relay-cdn
 include:cdn-relay-download
+include:cdn-relay-storage
 
 # 上游列表未覆盖的精确补充
 dl.google.com

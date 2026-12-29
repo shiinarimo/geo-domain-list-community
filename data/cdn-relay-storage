@@ -1,0 +1,5 @@
+# 海外网盘上传/下载（排除 @cn 国内条目）
+include:dropbox @-cn
+include:mega @-cn
+include:pikpak @-cn
+include:onedrive @-cn
